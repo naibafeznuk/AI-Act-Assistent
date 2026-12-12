@@ -1,0 +1,7 @@
+anthropic>=2.18
+ollama>=0.6
+chromadb>=1.5
+sentence-transformers>=5.0
+streamlit>=1.50
+beautifulsoup4>=4.12
+lxml>=5.0

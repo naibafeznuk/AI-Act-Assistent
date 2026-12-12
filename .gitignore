@@ -1,0 +1,25 @@
+# Python-Umgebung und Zwischendateien
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Lokale Vektordatenbank (wird mit `python build_index.py` neu erzeugt)
+chroma_db/
+
+# Geheimnisse – niemals einchecken
+.env
+.env.*
+*.key
+.streamlit/secrets.toml
+
+# System / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Claude-Code-Projektnotizen – nur lokal, nicht auf GitHub
+CLAUDE.md
+CLAUDE.local.md
+.claude/
